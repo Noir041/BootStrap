@@ -1,0 +1,23 @@
+/* estilos-bootstrap.css */
+/* Alumno: Clarense Alberto Cruz Hernandez */
+
+/* Color personalizado */
+.text-purple {
+    color: #6f42c1;
+}
+
+/* Efecto hover en tarjetas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Botón personalizado */
+.btn-light:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s ease;
+}
